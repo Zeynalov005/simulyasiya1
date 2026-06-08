@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Cff\\Desktop\\bilet3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|c:\\users\\cff\\desktop\\bilet3\\bilet3\\areas\\admin\\views\\people\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|solutionrelative:bilet3\\areas\\admin\\views\\people\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|c:\\users\\cff\\desktop\\bilet3\\bilet3\\areas\\admin\\controllers\\peoplecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|solutionrelative:bilet3\\areas\\admin\\controllers\\peoplecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|c:\\users\\cff\\desktop\\bilet3\\bilet3\\areas\\admin\\utilities\\extentions\\filevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|solutionrelative:bilet3\\areas\\admin\\utilities\\extentions\\filevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|c:\\users\\cff\\desktop\\bilet3\\bilet3\\areas\\admin\\viewmodels\\person\\updatepersonvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|solutionrelative:bilet3\\areas\\admin\\viewmodels\\person\\updatepersonvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|c:\\users\\cff\\desktop\\bilet3\\bilet3\\areas\\admin\\views\\people\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|solutionrelative:bilet3\\areas\\admin\\views\\people\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|c:\\users\\cff\\desktop\\bilet3\\bilet3\\areas\\admin\\views\\people\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|solutionrelative:bilet3\\areas\\admin\\views\\people\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|c:\\users\\cff\\desktop\\bilet3\\bilet3\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|solutionrelative:bilet3\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|c:\\users\\cff\\desktop\\bilet3\\bilet3\\areas\\admin\\utilities\\enums\\filesizetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA52C210-E7A9-4137-9E87-68B779B0FE77}|bilet3\\bilet3.csproj|solutionrelative:bilet3\\areas\\admin\\utilities\\enums\\filesizetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdatePersonVM.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Areas\\Admin\\ViewModels\\Person\\UpdatePersonVM.cs",
+              "RelativeDocumentMoniker": "bilet3\\Areas\\Admin\\ViewModels\\Person\\UpdatePersonVM.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Areas\\Admin\\ViewModels\\Person\\UpdatePersonVM.cs",
+              "RelativeToolTip": "bilet3\\Areas\\Admin\\ViewModels\\Person\\UpdatePersonVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T14:31:28.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Areas\\Admin\\Views\\People\\Update.cshtml",
+              "RelativeDocumentMoniker": "bilet3\\Areas\\Admin\\Views\\People\\Update.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Areas\\Admin\\Views\\People\\Update.cshtml",
+              "RelativeToolTip": "bilet3\\Areas\\Admin\\Views\\People\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T14:27:30.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Areas\\Admin\\Views\\People\\Create.cshtml",
+              "RelativeDocumentMoniker": "bilet3\\Areas\\Admin\\Views\\People\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Areas\\Admin\\Views\\People\\Create.cshtml",
+              "RelativeToolTip": "bilet3\\Areas\\Admin\\Views\\People\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T14:14:08.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Areas\\Admin\\Views\\People\\Index.cshtml",
+              "RelativeDocumentMoniker": "bilet3\\Areas\\Admin\\Views\\People\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Areas\\Admin\\Views\\People\\Index.cshtml",
+              "RelativeToolTip": "bilet3\\Areas\\Admin\\Views\\People\\Index.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T14:13:26.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "bilet3\\Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "bilet3\\Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T11:50:03.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FileSizeType.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Areas\\Admin\\Utilities\\Enums\\FileSizeType.cs",
+              "RelativeDocumentMoniker": "bilet3\\Areas\\Admin\\Utilities\\Enums\\FileSizeType.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Areas\\Admin\\Utilities\\Enums\\FileSizeType.cs",
+              "RelativeToolTip": "bilet3\\Areas\\Admin\\Utilities\\Enums\\FileSizeType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T11:48:11.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FileValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Areas\\Admin\\Utilities\\Extentions\\FileValidator.cs",
+              "RelativeDocumentMoniker": "bilet3\\Areas\\Admin\\Utilities\\Extentions\\FileValidator.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Areas\\Admin\\Utilities\\Extentions\\FileValidator.cs",
+              "RelativeToolTip": "bilet3\\Areas\\Admin\\Utilities\\Extentions\\FileValidator.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAkwDYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T11:47:28.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PeopleController.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Areas\\Admin\\Controllers\\PeopleController.cs",
+              "RelativeDocumentMoniker": "bilet3\\Areas\\Admin\\Controllers\\PeopleController.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\bilet3\\bilet3\\Areas\\Admin\\Controllers\\PeopleController.cs",
+              "RelativeToolTip": "bilet3\\Areas\\Admin\\Controllers\\PeopleController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAK4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T15:36:45.466Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
